@@ -19,7 +19,7 @@
 
 <div align="center">
   <img height="150" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=zzstar101&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=e11c1c&icon_color=e11c1c&text_color=8b949e" />
-  <img height="150" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=zzstar101&layout=compact&hide_border=true&bg_color=00000000&title_color=e11c1c&text_color=8b949e" />
+  <img height="150" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=zzstar101&layout=compact&hide_border=true&bg_color=00000000&title_color=e11c1c&text_color=8b949e&exclude_repo=seekdb,seekdb-fork" />
   <br />
   <img height="110" src="https://streak-stats.demolab.com/?user=zzstar101&locale=zh_Hans&hide_border=true&background=00000000&ring=E11C1C&fire=E11C1C&currStreakLabel=E11C1C&currStreakNum=8B949E&sideNums=8B949E&sideLabels=8B949E&dates=8B949E&stroke=8B949E40" alt="streak" />
   <br />
